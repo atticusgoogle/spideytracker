@@ -255,7 +255,7 @@ function TourSidebar({
                   <button 
                     onClick={() => onRemoveLocation(loc.id)}
                     style={{ background: 'transparent', border: 'none', color: '#F0131E', cursor: 'pointer', fontWeight: 'bold', fontSize: '16px' }}
-                  >✕</button>
+                  >X</button>
                 </div>
               ))
             )}
@@ -389,7 +389,7 @@ export default function MapComponent() {
         <div className="tracker-panel chamfered" style={{ position: 'absolute', top: '20px', right: '20px', width: '380px', maxHeight: 'calc(100vh - 40px)', zIndex: 10, display: 'flex', flexDirection: 'column' }}>
           <div className="tracker-header" style={{ background: 'rgba(0, 229, 255, 0.2)', color: '#00E5FF', borderBottom: '2px solid #00E5FF' }}>
             LOCATION DATA
-            <button onClick={() => setSelectedLocation(null)} style={{ background: 'transparent', border: 'none', color: '#00E5FF', cursor: 'pointer', fontSize: '16px' }}>✕</button>
+            <button onClick={() => setSelectedLocation(null)} style={{ background: 'transparent', border: 'none', color: '#00E5FF', cursor: 'pointer', fontSize: '16px' }}>X</button>
           </div>
           <div className="tracker-content">
             <div style={{ display: 'flex', flexDirection: 'column', gap: '15px', marginBottom: '20px' }}>
@@ -405,7 +405,7 @@ export default function MapComponent() {
             </div>
             <h3 style={{ margin: '0 0 5px 0', color: '#fff', fontSize: '18px', textTransform: 'uppercase', letterSpacing: '1px' }}>{selectedLocation.name}</h3>
             <div style={{ fontSize: '12px', color: '#00E5FF', marginBottom: '12px', letterSpacing: '0.5px' }}>
-              📍 {selectedLocation.searchQuery}
+              {selectedLocation.searchQuery}
             </div>
             <div className="badges">
               <span className={getBadgeClass(selectedLocation.era)}>{selectedLocation.era}</span>
@@ -433,7 +433,7 @@ export default function MapComponent() {
         <div className="tracker-panel chamfered" style={{ position: 'absolute', top: '20px', right: '20px', width: '380px', bottom: '20px', zIndex: 10 }}>
           <div className="tracker-header">
             TRACKING MANIFEST
-            <button onClick={() => setShowDirectionsPanel(false)} style={{ background: 'transparent', border: 'none', color: '#fff', cursor: 'pointer', fontSize: '16px' }}>✕</button>
+            <button onClick={() => setShowDirectionsPanel(false)} style={{ background: 'transparent', border: 'none', color: '#fff', cursor: 'pointer', fontSize: '16px' }}>X</button>
           </div>
           
           {googleMapsUrl && (

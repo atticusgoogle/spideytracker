@@ -1,0 +1,152 @@
+[
+  {
+    "id": "raimi-1",
+    "query": "535 W 116th St, New York, NY 10027",
+    "lat": 40.8080912,
+    "lng": -73.96194899999999
+  },
+  {
+    "id": "raimi-2",
+    "query": "476 5th Ave, New York, NY 10018",
+    "lat": 40.7533914,
+    "lng": -73.98213059999999
+  },
+  {
+    "id": "raimi-3",
+    "query": "175 5th Ave, New York, NY 10010",
+    "lat": 40.7410895,
+    "lng": -73.9896559
+  },
+  {
+    "id": "raimi-4",
+    "query": "233 Bleecker St, New York, NY 10014",
+    "lat": 40.7306131,
+    "lng": -74.0024801
+  },
+  {
+    "id": "raimi-5",
+    "query": "187 Chrystie St, New York, NY 10002",
+    "lat": 40.7218009,
+    "lng": -73.99225419999999
+  },
+  {
+    "id": "asm-1",
+    "query": "300 W 57th St, New York, NY 10019",
+    "lat": 40.7662354,
+    "lng": -73.9834869
+  },
+  {
+    "id": "asm-2",
+    "query": "15 W 81st St, New York, NY 10024",
+    "lat": 40.7827303,
+    "lng": -73.97264679999999
+  },
+  {
+    "id": "asm-3",
+    "query": "Delancey St & Clinton St, New York, NY 10002",
+    "lat": 40.7178262,
+    "lng": -73.98572349999999
+  },
+  {
+    "id": "asm-4",
+    "query": "Brooklyn Bridge, New York, NY 10038",
+    "lat": 40.7080212,
+    "lng": -73.9994036
+  },
+  {
+    "id": "asm-5",
+    "query": "14th St to 17th St, New York, NY 10003",
+    "lat": 40.7356157,
+    "lng": -73.9867505
+  },
+  {
+    "id": "mcu-1",
+    "query": "4 South St, New York, NY 10004",
+    "lat": 40.701731,
+    "lng": -74.0137292
+  },
+  {
+    "id": "mcu-2",
+    "query": "31st St & Astoria Blvd, Astoria, NY 11102",
+    "lat": 40.77006919999999,
+    "lng": -73.9180921
+  },
+  {
+    "id": "mcu-3",
+    "query": "Washington Square, New York, NY 10012",
+    "lat": 40.7302953,
+    "lng": -73.9980718
+  },
+  {
+    "id": "mcu-4",
+    "query": "W 33rd St & 8th Ave, New York, NY 10001",
+    "lat": 40.7515203,
+    "lng": -73.99393289999999
+  },
+  {
+    "id": "mcu-5",
+    "query": "177 Bleecker St, New York, NY 10012",
+    "lat": 40.7290706,
+    "lng": -74.00063709999999
+  },
+  {
+    "id": "new-1",
+    "query": "Broadway & 7th Ave (W 42nd to W 47th St), New York, NY 10036",
+    "lat": 40.7579649,
+    "lng": -73.9855426
+  },
+  {
+    "id": "new-2",
+    "query": "E 59th St & 2nd Ave, New York, NY 10022",
+    "lat": 40.7606162,
+    "lng": -73.96437089999999
+  },
+  {
+    "id": "new-3",
+    "query": "405 Lexington Ave, New York, NY 10174",
+    "lat": 40.751793,
+    "lng": -73.975574
+  },
+  {
+    "id": "new-4",
+    "query": "88-39 69th Rd, Forest Hills, NY 11375",
+    "lat": 40.7103386,
+    "lng": -73.8550753
+  },
+  {
+    "id": "new-5",
+    "query": "727 Manhattan Ave, Brooklyn, NY 11222",
+    "lat": 40.7260447,
+    "lng": -73.95234409999999
+  },
+  {
+    "id": "new-6",
+    "query": "999 Jamaica Ave, Brooklyn, NY 11208",
+    "lat": 40.69370809999999,
+    "lng": -73.86933909999999
+  },
+  {
+    "id": "new-7",
+    "query": "Alexander Hamilton Bridge, New York, NY 10033",
+    "lat": 40.8460058,
+    "lng": -73.9302526
+  },
+  {
+    "id": "new-8",
+    "query": "490 Riverside Dr, New York, NY 10027",
+    "lat": 40.811935,
+    "lng": -73.963083
+  },
+  {
+    "id": "new-9",
+    "query": "Bow Bridge, Central Park, New York, NY 10024",
+    "lat": 40.7757544,
+    "lng": -73.97177839999999
+  },
+  {
+    "id": "new-10",
+    "query": "5 Tudor City Pl, New York, NY 10017",
+    "lat": 40.7481871,
+    "lng": -73.9710575
+  }
+]

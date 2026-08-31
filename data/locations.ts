@@ -1,0 +1,341 @@
+export interface Location {
+  id: string;
+  name: string;
+  searchQuery: string;
+  lat: number;
+  lng: number;
+  era: string;
+  movie: string;
+  description: string;
+  quote: string;
+  movieImage: string;
+  placeImage?: string;
+}
+
+export const locations: Location[] = [
+  {
+    "id": "raimi-1",
+    "name": "Columbia University",
+    "searchQuery": "535 W 116th St, New York, NY 10027",
+    "lat": 40.8080912,
+    "lng": -73.96194899999999,
+    "era": "Sam Raimi",
+    "movie": "Spider-Man (2002)",
+    "description": "The site of the science field trip where Peter Parker is bitten by the genetically altered spider.",
+    "quote": "Go web, go!",
+    "movieImage": "/images/raimi_1_columbia.jpg",
+    "placeImage": "/images/places/raimi-1.jpg"
+  },
+  {
+    "id": "raimi-2",
+    "name": "New York Public Library",
+    "searchQuery": "476 5th Ave, New York, NY 10018",
+    "lat": 40.7533914,
+    "lng": -73.98213059999999,
+    "era": "Sam Raimi",
+    "movie": "Spider-Man (2002)",
+    "description": "Uncle Ben drops Peter off and delivers his legendary speech.",
+    "quote": "With great power comes great responsibility.",
+    "movieImage": "/images/raimi_2_library.jpg",
+    "placeImage": "/images/places/raimi-2.jpg"
+  },
+  {
+    "id": "raimi-3",
+    "name": "The Flatiron Building",
+    "searchQuery": "175 5th Ave, New York, NY 10010",
+    "lat": 40.7410895,
+    "lng": -73.9896559,
+    "era": "Sam Raimi",
+    "movie": "Spider-Man (2002)",
+    "description": "The exterior of the Daily Bugle, run by J. Jonah Jameson.",
+    "quote": "I want pictures of Spider-Man!",
+    "movieImage": "/images/raimi_3_flatiron.jpg",
+    "placeImage": "/images/places/raimi-3.jpg"
+  },
+  {
+    "id": "raimi-4",
+    "name": "Joe's Pizza (Original Location)",
+    "searchQuery": "233 Bleecker St, New York, NY 10014",
+    "lat": 40.7306131,
+    "lng": -74.0024801,
+    "era": "Sam Raimi",
+    "movie": "Spider-Man 2 (2004)",
+    "description": "The parlor where Peter struggles to hold down his delivery job.",
+    "quote": "Pizza time.",
+    "movieImage": "/images/raimi_4_pizza.jpg",
+    "placeImage": "/images/places/raimi-4.jpg"
+  },
+  {
+    "id": "raimi-5",
+    "name": "Peter Parker's Apartment",
+    "searchQuery": "187 Chrystie St, New York, NY 10002",
+    "lat": 40.7218009,
+    "lng": -73.99225419999999,
+    "era": "Sam Raimi",
+    "movie": "Spider-Man 2 (2004)",
+    "description": "Mr. Ditkovich's rundown apartment building.",
+    "quote": "You'll get your rent when you fix this damn door!",
+    "movieImage": "/images/raimi_5_apartment.jpg",
+    "placeImage": "/images/places/raimi-5.jpg"
+  },
+  {
+    "id": "asm-1",
+    "name": "Hearst Tower",
+    "searchQuery": "300 W 57th St, New York, NY 10019",
+    "lat": 40.7662354,
+    "lng": -73.9834869,
+    "era": "Amazing Spider-Man",
+    "movie": "The Amazing Spider-Man (2012)",
+    "description": "The distinctive glass building used as the exterior and lobby of Oscorp Tower.",
+    "quote": "I'm the guy who created you.",
+    "movieImage": "/images/asm_1_hearst.jpg",
+    "placeImage": "/images/places/asm-1.jpg"
+  },
+  {
+    "id": "asm-2",
+    "name": "Gwen Stacy's Apartment",
+    "searchQuery": "15 W 81st St, New York, NY 10024",
+    "lat": 40.7827303,
+    "lng": -73.97264679999999,
+    "era": "Amazing Spider-Man",
+    "movie": "The Amazing Spider-Man (2012)",
+    "description": "The luxury building across from the Natural History Museum where Peter and Gwen kiss.",
+    "quote": "Easy, bug boy.",
+    "movieImage": "/images/asm_2_gwen.jpg",
+    "placeImage": "/images/places/asm-2.jpg"
+  },
+  {
+    "id": "asm-3",
+    "name": "Williamsburg Bridge",
+    "searchQuery": "Delancey St & Clinton St, New York, NY 10002",
+    "lat": 40.7178262,
+    "lng": -73.98572349999999,
+    "era": "Amazing Spider-Man",
+    "movie": "The Amazing Spider-Man (2012)",
+    "description": "The site of the fiery battle where Spidey saves a young boy from the Lizard.",
+    "quote": "Put on the mask.",
+    "movieImage": "/images/asm_3_williamsburg.jpg",
+    "placeImage": "/images/places/asm-3.jpg"
+  },
+  {
+    "id": "asm-4",
+    "name": "The Brooklyn Bridge",
+    "searchQuery": "Brooklyn Bridge, New York, NY 10038",
+    "lat": 40.7080212,
+    "lng": -73.9994036,
+    "era": "Amazing Spider-Man",
+    "movie": "The Amazing Spider-Man 2 (2014)",
+    "description": "Where Peter romantically spells out 'I LOVE YOU' with his webbing for Gwen.",
+    "quote": "You're my path.",
+    "movieImage": "/images/asm_4_brooklyn.jpg",
+    "placeImage": "/images/places/asm-4.jpg"
+  },
+  {
+    "id": "asm-5",
+    "name": "Union Square Park",
+    "searchQuery": "14th St to 17th St, New York, NY 10003",
+    "lat": 40.7356157,
+    "lng": -73.9867505,
+    "era": "Amazing Spider-Man",
+    "movie": "The Amazing Spider-Man 2 (2014)",
+    "description": "The site of Peter and Gwen's emotional reunion before they are attacked by Electro.",
+    "quote": "You're Spider-Man, and I love that.",
+    "movieImage": "/images/asm_5_union_square.jpg",
+    "placeImage": "/images/places/asm-5.jpg"
+  },
+  {
+    "id": "mcu-1",
+    "name": "Staten Island Ferry Terminal",
+    "searchQuery": "4 South St, New York, NY 10004",
+    "lat": 40.701731,
+    "lng": -74.0137292,
+    "era": "MCU",
+    "movie": "Spider-Man: Homecoming (2017)",
+    "description": "The launching point for the massive boat-splitting battle between Spider-Man and the Vulture.",
+    "quote": "If you're nothing without the suit, then you shouldn't have it.",
+    "movieImage": "/images/mcu_1_ferry.jpg",
+    "placeImage": "/images/places/mcu-1.jpg"
+  },
+  {
+    "id": "mcu-2",
+    "name": "Astoria Boulevard Station",
+    "searchQuery": "31st St & Astoria Blvd, Astoria, NY 11102",
+    "lat": 40.77006919999999,
+    "lng": -73.9180921,
+    "era": "MCU",
+    "movie": "Spider-Man: Homecoming (2017)",
+    "description": "Featured during a classic Spidey patrol montage set to the Ramones.",
+    "quote": "Do a flip!",
+    "movieImage": "/images/mcu_2_astoria.jpg",
+    "placeImage": "/images/places/mcu-2.jpg"
+  },
+  {
+    "id": "mcu-3",
+    "name": "Washington Square Park",
+    "searchQuery": "Washington Square, New York, NY 10012",
+    "lat": 40.7302953,
+    "lng": -73.9980718,
+    "era": "MCU",
+    "movie": "Avengers: Infinity War (2018)",
+    "description": "The backdrop for the skirmish with Cull Obsidian, where Peter swings out of his school bus.",
+    "quote": "Hey man, what's up Mr. Stark?",
+    "movieImage": "/images/mcu_3_washington_square.jpg",
+    "placeImage": "/images/places/mcu-3.jpg"
+  },
+  {
+    "id": "mcu-4",
+    "name": "Penn Station Subway Entrance",
+    "searchQuery": "W 33rd St & 8th Ave, New York, NY 10001",
+    "lat": 40.7515203,
+    "lng": -73.99393289999999,
+    "era": "MCU",
+    "movie": "Spider-Man: No Way Home (2021)",
+    "description": "The exact spot where J. Jonah Jameson drops the bombshell identity reveal.",
+    "quote": "Spider-Man's name is Peter Parker!",
+    "movieImage": "/images/mcu_4_penn_station.jpg",
+    "placeImage": "/images/places/mcu-4.jpg"
+  },
+  {
+    "id": "mcu-5",
+    "name": "The Sanctum Sanctorum (Exterior)",
+    "searchQuery": "177 Bleecker St, New York, NY 10012",
+    "lat": 40.7290706,
+    "lng": -74.00063709999999,
+    "era": "MCU",
+    "movie": "Spider-Man: No Way Home (2021)",
+    "description": "The Bleecker Street neighborhood where Doctor Strange lives, heavily featured as a safe house.",
+    "quote": "Please, call me Stephen.",
+    "movieImage": "/images/mcu_5_sanctum.jpg",
+    "placeImage": "/images/places/mcu-5.jpg"
+  },
+  {
+    "id": "new-1",
+    "name": "Times Square",
+    "searchQuery": "Broadway & 7th Ave (W 42nd to W 47th St), New York, NY 10036",
+    "lat": 40.7579649,
+    "lng": -73.9855426,
+    "era": "Multiple",
+    "movie": "Spider-Man (2002) / The Amazing Spider-Man 2 (2014)",
+    "description": "Site of the World Unity Festival attack and the massive showdown against Electro.",
+    "quote": "It's my birthday. Now it's time for me to light my candles!",
+    "movieImage": "/images/new_1_times_square.webp",
+    "placeImage": "/images/places/new-1.jpg"
+  },
+  {
+    "id": "new-2",
+    "name": "Roosevelt Island Tramway",
+    "searchQuery": "E 59th St & 2nd Ave, New York, NY 10022",
+    "lat": 40.7606162,
+    "lng": -73.96437089999999,
+    "era": "Sam Raimi",
+    "movie": "Spider-Man (2002)",
+    "description": "The Green Goblin forces Spider-Man to choose between saving MJ or a tram full of kids.",
+    "quote": "Let die the woman you love... or suffer the little children!",
+    "movieImage": "/images/new_2_roosevelt_island.jpg",
+    "placeImage": "/images/places/new-2.jpg"
+  },
+  {
+    "id": "new-3",
+    "name": "The Chrysler Building",
+    "searchQuery": "405 Lexington Ave, New York, NY 10174",
+    "lat": 40.751793,
+    "lng": -73.975574,
+    "era": "Sam Raimi",
+    "movie": "Spider-Man (2002)",
+    "description": "Peter perches atop one of the building's eagle gargoyles to mourn Uncle Ben.",
+    "quote": "Whatever life holds in store for me, I will never forget these words.",
+    "movieImage": "/images/new_3_chrysler.jpg",
+    "placeImage": "/images/places/new-3.jpg"
+  },
+  {
+    "id": "new-4",
+    "name": "Aunt May & Uncle Ben's House",
+    "searchQuery": "88-39 69th Rd, Forest Hills, NY 11375",
+    "lat": 40.7103386,
+    "lng": -73.8550753,
+    "era": "Sam Raimi",
+    "movie": "Spider-Man (2002)",
+    "description": "The quintessential Parker family home located in Forest Hills, Queens.",
+    "quote": "You are not Superman, you know.",
+    "movieImage": "/images/new_4_aunt_may.jpg",
+    "placeImage": "/images/places/new-4.jpg"
+  },
+  {
+    "id": "new-5",
+    "name": "Peter Pan Donut & Pastry Shop",
+    "searchQuery": "727 Manhattan Ave, Brooklyn, NY 11222",
+    "lat": 40.7260447,
+    "lng": -73.95234409999999,
+    "era": "MCU",
+    "movie": "Spider-Man: No Way Home (2021)",
+    "description": "The retro diner where MJ works at the bittersweet conclusion of the film.",
+    "quote": "I'll see you around.",
+    "movieImage": "/images/new_5_peter_pan.jpg",
+    "placeImage": "/images/places/new-5.jpg"
+  },
+  {
+    "id": "new-6",
+    "name": "Midtown High School",
+    "searchQuery": "999 Jamaica Ave, Brooklyn, NY 11208",
+    "lat": 40.69370809999999,
+    "lng": -73.86933909999999,
+    "era": "MCU",
+    "movie": "Spider-Man: Homecoming (2017)",
+    "description": "The historic Brooklyn building that served as the exterior for Peter's high school.",
+    "quote": "I'm just Peter Parker.",
+    "movieImage": "/images/new_6_midtown_high.webp",
+    "placeImage": "/images/places/new-6.jpg"
+  },
+  {
+    "id": "new-7",
+    "name": "Alexander Hamilton Bridge",
+    "searchQuery": "Alexander Hamilton Bridge, New York, NY 10033",
+    "lat": 40.8460058,
+    "lng": -73.9302526,
+    "era": "MCU",
+    "movie": "Spider-Man: No Way Home (2021)",
+    "description": "The setting for the chaotic traffic jam where Doc Ock makes his grand entrance.",
+    "quote": "Hello, Peter.",
+    "movieImage": "/images/new_7_alexander_hamilton.jpg",
+    "placeImage": "/images/places/new-7.jpg"
+  },
+  {
+    "id": "new-8",
+    "name": "Riverside Church",
+    "searchQuery": "490 Riverside Dr, New York, NY 10027",
+    "lat": 40.811935,
+    "lng": -73.963083,
+    "era": "Sam Raimi",
+    "movie": "Spider-Man 2 (2004)",
+    "description": "Where Mary Jane abandons John Jameson at the altar in her wedding dress.",
+    "quote": "I can't survive without you.",
+    "movieImage": "/images/new_8_riverside_church.jpg",
+    "placeImage": "/images/places/new-8.jpg"
+  },
+  {
+    "id": "new-9",
+    "name": "Bow Bridge",
+    "searchQuery": "Bow Bridge, Central Park, New York, NY 10024",
+    "lat": 40.7757544,
+    "lng": -73.97177839999999,
+    "era": "Sam Raimi",
+    "movie": "Spider-Man 3 (2007)",
+    "description": "A classic Central Park landmark featured during romantic moments between Peter and Mary Jane.",
+    "quote": "I'm gonna ask her to marry me.",
+    "movieImage": "/images/new_9_bow_bridge.jpg",
+    "placeImage": "/images/places/new-9.jpg"
+  },
+  {
+    "id": "new-10",
+    "name": "Tudor City Apartments",
+    "searchQuery": "5 Tudor City Pl, New York, NY 10017",
+    "lat": 40.7481871,
+    "lng": -73.9710575,
+    "era": "Sam Raimi",
+    "movie": "Spider-Man (2002)",
+    "description": "The gothic brick exterior used for Norman and Harry Osborn's lavish penthouse.",
+    "quote": "Avenge me!",
+    "movieImage": "/images/new_10_tudor_city.avif",
+    "placeImage": "/images/places/new-10.jpg"
+  }
+];

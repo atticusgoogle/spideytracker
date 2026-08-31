@@ -1,0 +1,201 @@
+@import url('https://fonts.cdnfonts.com/css/google-sans');
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background: #000;
+  font-family: 'Google Sans', 'Product Sans', sans-serif;
+  overflow: hidden;
+  color: #e2e8f0;
+}
+
+/* Tactical Map Overrides */
+.gm-style-cc, .gmnoprint {
+  display: none !important; /* Hide default google map UI to enhance immersion */
+}
+
+/* Base Panel Style */
+.tracker-panel {
+  background: rgba(5, 10, 31, 0.85);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(0, 229, 255, 0.2);
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.8), inset 0 0 20px rgba(0, 229, 255, 0.05);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Angled corners for high-tech feel */
+.chamfered {
+  clip-path: polygon(0 0, calc(100% - 20px) 0, 100% 20px, 100% 100%, 20px 100%, 0 calc(100% - 20px));
+}
+
+.tracker-header {
+  background: rgba(240, 19, 30, 0.85);
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  padding: 12px 20px;
+  font-weight: 900;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 2px solid #F0131E;
+}
+
+.tracker-header::before {
+  content: "SYS.TRACK //";
+  font-size: 10px;
+  opacity: 0.7;
+  margin-right: 10px;
+}
+
+.tracker-content {
+  padding: 20px;
+  flex: 1;
+  overflow-y: auto;
+}
+
+/* Custom Scrollbar for Webkit */
+.tracker-content::-webkit-scrollbar {
+  width: 4px;
+}
+.tracker-content::-webkit-scrollbar-track {
+  background: rgba(0, 229, 255, 0.05);
+}
+.tracker-content::-webkit-scrollbar-thumb {
+  background: #00E5FF;
+}
+
+/* UI Elements */
+.tracker-input {
+  width: 100%;
+  padding: 12px;
+  background: rgba(0, 0, 0, 0.5);
+  border: 1px solid rgba(0, 229, 255, 0.3);
+  color: #00E5FF;
+  font-family: 'Google Sans', monospace;
+  font-size: 14px;
+  box-sizing: border-box;
+  outline: none;
+  transition: border-color 0.2s;
+}
+.tracker-input:focus {
+  border-color: #00E5FF;
+  box-shadow: 0 0 10px rgba(0, 229, 255, 0.2);
+}
+.tracker-input::placeholder {
+  color: rgba(0, 229, 255, 0.3);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.tracker-btn {
+  width: 100%;
+  padding: 12px;
+  background: rgba(0, 229, 255, 0.05);
+  border: 1px solid #00E5FF;
+  color: #00E5FF;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: bold;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-family: 'Google Sans', sans-serif;
+  margin-top: 15px;
+}
+.tracker-btn:hover:not(:disabled) {
+  background: #00E5FF;
+  color: #050A1F;
+  box-shadow: 0 0 15px rgba(0, 229, 255, 0.4);
+}
+.tracker-btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.tracker-btn.danger {
+  border-color: #F0131E;
+  color: #F0131E;
+  background: rgba(240, 19, 30, 0.05);
+}
+.tracker-btn.danger:hover:not(:disabled) {
+  background: #F0131E;
+  color: #fff;
+  box-shadow: 0 0 15px rgba(240, 19, 30, 0.4);
+}
+
+/* List Items */
+.sighting-item {
+  padding: 12px;
+  border-left: 3px solid #00E5FF;
+  background: rgba(0, 229, 255, 0.05);
+  margin-bottom: 10px;
+  font-size: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.sighting-item .name {
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* Directions List */
+.dir-step {
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 13px;
+  line-height: 1.5;
+  color: #cbd5e1;
+  display: flex;
+  gap: 12px;
+}
+.dir-step .step-num {
+  color: #00E5FF;
+  font-family: monospace;
+  font-weight: bold;
+}
+.dir-step strong {
+  color: #fff;
+}
+
+.badges .badge {
+  display: inline-block;
+  padding: 4px 8px;
+  font-size: 10px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-radius: 2px;
+  margin-right: 8px;
+  margin-bottom: 10px;
+}
+.badge.mcu { background: #d4af37; color: #000; }
+.badge.raimi { background: #b00; color: #fff; }
+.badge.asm { background: #0055a4; color: #fff; }
+
+
+/* Places Autocomplete Styles */
+.pac-container {
+  z-index: 99999 !important;
+  background-color: #050A1F !important;
+  border: 1px solid #00E5FF !important;
+  font-family: 'Google Sans', sans-serif !important;
+}
+.pac-item {
+  color: #E2E8F0 !important;
+  border-top: 1px solid rgba(0, 229, 255, 0.1) !important;
+}
+.pac-item:hover {
+  background-color: rgba(0, 229, 255, 0.2) !important;
+}
+.pac-item-query {
+  color: #00E5FF !important;
+}
+.pac-matched {
+  color: #F0131E !important;
+}
